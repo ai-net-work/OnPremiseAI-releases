@@ -1,4 +1,4 @@
-# OnPremiseAI
+# Chat 김비서AI
 
 사내 문서를 AI로 검색하는 로컬 RAG 시스템입니다.  
 인터넷 없이 사내 PC에서 완전히 동작합니다.
@@ -14,7 +14,7 @@
 
 ## 설치
 
-1. [최신 릴리즈](../../releases/latest)에서 `OnPremiseAI-vX.X.X.zip` 다운로드
+1. [최신 릴리즈](../../releases/latest)에서 `Chat-KimBiseoAI-vX.X.X.zip` 다운로드
 2. 압축 해제 → `installer\install.bat` **관리자 권한으로 실행**
 3. 설치 완료 후 브라우저에서 `http://localhost:8000` 접속
 
